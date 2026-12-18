@@ -1,0 +1,7 @@
+# Direct dependency versions used for the included reference run.
+# This is a tested environment specification, not a full dependency lock file.
+numpy==2.2.5
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+.
