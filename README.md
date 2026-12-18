@@ -4,8 +4,6 @@ A course-based Python project connecting mathematical formulations, numerical al
 
 [中文说明](README.zh-CN.md) · [Reference results](results/seed42/report.md) · [Methods and experiment design](docs/methods.md)
 
-[Project interview questions](docs/interview.md)
-
 ## What this project does
 
 | Module | Implementation | Main question |
