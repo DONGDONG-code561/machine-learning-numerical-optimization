@@ -4,7 +4,6 @@
 
 [English README](README.md) · [实际运行结果](results/seed42/report.md) · [方法说明](docs/methods.md)
 
-[项目模拟面试问题](docs/interview.md)
 
 ## 项目内容
 
@@ -51,6 +50,3 @@ python -m unittest discover -s tests -v
 
 在同一个 3 × 3 正定二次问题上，共轭梯度、最速下降和固定步长梯度下降分别用 3、44 和 80 步达到残差阈值。在最小二乘实验中，标准化将 Hessian 条件数从约 1,060 降到 1.37，达到相同预测误差所需的步数从 30 降到 9。计算开销和实验设置见[方法说明](docs/methods.md#3-numerical-optimization)。
 
-## 如何描述项目经历
-
-建议使用“基于课程练习，整理并扩展机器学习与数值优化实验项目”的表述。项目保留了课程的主要技术内容，并新增模块化结构、梯度检查、自动化测试和结果报告。详细区别见 [来源与改动说明](docs/provenance.md)。
